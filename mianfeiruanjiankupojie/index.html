@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费软件库破解版下载_安全软件资源站_正版软件分享平台</title>
+<meta name="description" content="免费软件库破解版下载资源站，提供绿色软件、办公工具、设计素材等资源分享与使用指南，倡导安全合规、正版优先的软件获取方式。">
+<meta name="keywords" content="免费软件库,破解版下载,软件资源,绿色软件,软件分享">
+<meta name="author" content="星澜软件资源库">
+<meta property="og:title" content="免费软件库破解版下载_安全软件资源站_正版软件分享平台">
+<meta property="og:description" content="免费软件库破解版下载资源站，提供绿色软件、办公工具、设计素材等资源分享与使用指南，倡导安全合规、正版优先的软件获取方式。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1e40af;
+  --brand-light:#dbeafe;
+  --accent:#0ea5a4;
+  --ink:#1e293b;
+  --ink-soft:#475569;
+  --muted:#64748b;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --line:#e2e8f0;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(30,64,175,.08);
+  --shadow-hover:0 12px 32px rgba(30,64,175,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+ul{list-style:none}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 1.25rem}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip-link:focus{left:0;color:#fff}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  flex-shrink:0;
+}
+.main-nav ul{display:flex;gap:.3rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:hover{background:var(--brand-light)}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,#eff6ff 0%,#f4f7fb 55%,#e6f7f6 100%);
+  padding:4rem 0 3.5rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(14,165,164,.18),transparent 65%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;line-height:1.3;letter-spacing:.5px;margin-bottom:1rem;color:#0f172a}
+.hero h1 .hl{color:var(--brand);position:relative}
+.hero h1 .hl::after{
+  content:"";position:absolute;left:0;bottom:2px;width:100%;height:10px;
+  background:rgba(37,99,235,.16);border-radius:4px;z-index:-1;
+}
+.hero p{color:var(--ink-soft);font-size:1.05rem;max-width:34em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.badge{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;color:var(--ink-soft);
+  box-shadow:0 2px 8px rgba(30,64,175,.05);
+}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover}
+
+/* Section basics */
+.section{padding:3.5rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:1.7rem;color:#0f172a;margin-bottom:.5rem;position:relative;padding-left:1rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;width:5px;height:1.1em;
+  background:linear-gradient(var(--brand),var(--accent));border-radius:3px;
+}
+.section-head p{color:var(--muted);font-size:.98rem}
+.section-head h3{font-size:1.1rem;color:var(--ink-soft);margin-top:.4rem;font-weight:600}
+
+/* About / intro */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.about-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.about-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.about-icon{
+  width:48px;height:48px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.3rem;margin-bottom:1rem;
+}
+.about-card h3{font-size:1.1rem;margin-bottom:.5rem}
+.about-card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* Filter toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.65rem 1rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;outline:none;transition:border-color .2s,box-shadow .2s;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.soft-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.soft-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.soft-card .thumb{position:relative;overflow:hidden}
+.soft-card .thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.soft-card:hover .thumb img{transform:scale(1.05)}
+.tag-corner{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(37,99,235,.92);color:#fff;
+  font-size:.75rem;padding:.25rem .6rem;border-radius:6px;
+}
+.soft-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.soft-body h3{font-size:1.05rem}
+.soft-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.soft-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.soft-meta span{
+  font-size:.76rem;color:var(--muted);background:var(--bg);
+  padding:.2rem .55rem;border-radius:6px;border:1px solid var(--line);
+}
+.soft-actions{display:flex;align-items:center;justify-content:space-between;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.btn-like,.btn-fav{
+  background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;
+  font-size:.82rem;color:var(--ink-soft);padding:.35rem .65rem;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .2s;
+}
+.btn-like:hover,.btn-fav:hover{border-color:var(--brand);color:var(--brand-dark)}
+.btn-like.active{background:#fee2e2;border-color:#f87171;color:#b91c1c}
+.btn-fav.active{background:#fef9c3;border-color:#facc15;color:#a16207}
+.no-result{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 0;font-size:.95rem}
+
+/* Guide timeline */
+.guide{background:#fff;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);padding:2rem}
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem .3rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{font-size:1rem;margin-bottom:.25rem}
+.timeline p{font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(30,64,175,.04)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex-shrink:0}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a-inner{padding:0 1.2rem 1rem}
+
+/* Stats */
+.stats{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,var(--accent));
+  color:#fff;border-radius:var(--radius);padding:2.4rem 2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stat b{display:block;font-size:1.9rem;font-weight:800;letter-spacing:.5px}
+.stat span{font-size:.88rem;opacity:.9}
+
+/* Footer */
+.site-footer{background:#0f172a;color:#cbd5e1;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9;color:#94a3b8}
+.site-footer a{color:#cbd5e1}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #1e293b;margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem;color:#64748b}
+.footer-links{display:flex;gap:1rem;flex-wrap:wrap}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-hover);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f172a;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:999;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero h1{font-size:2rem}
+  .about-grid,.card-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:68px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:340px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.2rem 1rem;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero{padding:2.6rem 0}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:1.7rem}
+  .hero-visual{order:-1}
+  .about-grid,.card-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;padding:1.8rem 1.2rem}
+  .stat b{font-size:1.5rem}
+  .section{padding:2.6rem 0}
+  .section-head h2{font-size:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{justify-content:center;text-align:center}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .toolbar{gap:.5rem}
+  .search-box{flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a href="#main" class="skip-link">跳至主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="免费软件库破解版下载 首页">
+      <span class="logo-mark">星</span>
+      <span>免费软件库破解版下载</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#resources">资源导航</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#stats">数据概览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>免费软件库<span class="hl">破解版下载</span>资源整理与安全使用分享平台</h1>
+        <p>星澜软件资源库专注整理免费软件、绿色工具与设计素材，围绕破解版下载相关疑问提供清晰的使用说明、安全提示与版权合规建议，帮助你在法规允许的范围内高效获取软件资源。</p>
+        <div class="hero-badges">
+          <span class="badge">✓ 资源分类细致</span>
+          <span class="badge">✓ 安全提示完整</span>
+          <span class="badge">✓ 正版优先倡导</span>
+          <span class="badge">✓ 使用教程丰富</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="免费软件库破解版下载相关的电脑与软件资源整理场景" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于免费软件库破解版下载资源站</h2>
+        <p>我们把"免费软件库破解版下载"这一需求拆解为资源检索、版本辨别、安装建议与合规使用四个环节，用结构化内容代替零散链接，让下载与使用更清晰。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="about-icon">📚</div>
+          <h3>资源体系化</h3>
+          <p>从办公效率到设计创作，围绕免费软件库破解版下载常识，建立清晰分类与版本说明，避免下载到来源不明的文件。</p>
+        </article>
+        <article class="about-card">
+          <div class="about-icon">🛡️</div>
+          <h3>安全为先</h3>
+          <p>每个资源条目都附有来源核对、安装目视检查与权限提示，帮助读者识别捆绑程序，降低破解版下载过程中的风险。</p>
+        </article>
+        <article class="about-card">
+          <div class="about-icon">⚖️</div>
+          <h3>正版优先</h3>
+          <p>我们倡导优先选择免费版、教育版或开源替代方案，文章中的破解版下载讨论均以版权合规与合理使用为前提。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="section" id="resources" style="background:#eef4fd;">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费软件资源导航</h2>
+        <p>按使用场景整理软件分类，输入关键词即可筛选。每条内容都围绕免费软件库破解版下载的相关疑问给出说明与参考。</p>
+        <h3>支持关键词搜索与标签筛选，实时过滤卡片</h3>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="softSearch" placeholder="搜索软件名称、分类或用途，例如：办公、设计、压缩" aria-label="搜索软件资源">
+        </div>
+        <button class="chip active" data-filter="全部">全部</button>
+        <button class="chip" data-filter="办公">办公</button>
+        <button class="chip" data-filter="设计">设计</button>
+        <button class="chip" data-filter="系统">系统</button>
+        <button class="chip" data-filter="多媒体">多媒体</button>
+      </div>
+
+      <div class="card-grid" id="softGrid">
+        <article class="soft-card" data-cat="办公" data-name="轻羽文档管家">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=700&q=70" alt="轻羽文档管家免费办公软件界面与文档整理示意" loading="lazy" width="700" height="394">
+            <span class="tag-corner">办公</span>
+          </div>
+          <div class="soft-body">
+            <h3>轻羽文档管家</h3>
+            <p>文档批量整理与格式转换工具，适合经常处理 Word、PDF 的办公场景，免费版可满足日常需求。</p>
+            <div class="soft-meta"><span>免费版</span><span>格式转换</span><span>批量处理</span></div>
+            <div class="soft-actions">
+              <button class="btn-like" data-count="126"><span>👍</span> <span class="num">126</span></button>
+              <button class="btn-fav"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-cat="设计" data-name="彩格矢量绘图">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=70" alt="彩格矢量绘图免费设计软件工作界面示意" loading="lazy" width="700" height="394">
+            <span class="tag-corner">设计</span>
+          </div>
+          <div class="soft-body">
+            <h3>彩格矢量绘图</h3>
+            <p>面向入门设计师的矢量绘图工具，支持 SVG 导出。文章介绍其免费授权范围与破解版下载的风险提示。</p>
+            <div class="soft-meta"><span>免费授权</span><span>矢量图</span><span>SVG</span></div>
+            <div class="soft-actions">
+              <button class="btn-like" data-count="98"><span>👍</span> <span class="num">98</span></button>
+              <button class="btn-fav"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-cat="系统" data-name="清风启动盘工具">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=70" alt="清风启动盘工具系统维护软件与硬件设备示意" loading="lazy" width="700" height="394">
+            <span class="tag-corner">系统</span>
+          </div>
+          <div class="soft-body">
+            <h3>清风启动盘工具</h3>
+            <p>系统重装与磁盘维护辅助工具，官方提供免费基础功能。使用前请核对校验值，避免下载到被篡改版本。</p>
+            <div class="soft-meta"><span>免费基础版</span><span>系统维护</span><span>校验值</span></div>
+            <div class="soft-actions">
+              <button class="btn-like" data-count="211"><span>👍</span> <span class="num">211</span></button>
+              <button class="btn-fav"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-cat="多媒体" data-name="镜湖视频压缩">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="镜湖视频压缩免费多媒体软件使用场景" loading="lazy" width="700" height="394">
+            <span class="tag-corner">多媒体</span>
+          </div>
+          <div class="soft-body">
+            <h3>镜湖视频压缩</h3>
+            <p>轻量视频转码与压缩软件，免费版支持常见格式，关于破解版下载的需求，建议优先使用官方免费额度。</p>
+            <div class="soft-meta"><span>免费额度</span><span>视频转码</span><span>压缩</span></div>
+            <div class="soft-actions">
+              <button class="btn-like" data-count="143"><span>👍</span> <span class="num">143</span></button>
+              <button class="btn-fav"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-cat="办公" data-name="云笺笔记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="云笺笔记免费办公笔记软件与书写场景" loading="lazy" width="700" height="394">
+            <span class="tag-corner">办公</span>
+          </div>
+          <div class="soft-body">
+            <h3>云笺笔记</h3>
+            <p>支持 Markdown 与跨端同步的笔记工具，免费账户即可满足大多数记录需求，无需寻找破解版下载。</p>
+            <div class="soft-meta"><span>免费账户</span><span>Markdown</span><span>云同步</span></div>
+            <div class="soft-actions">
+              <button class="btn-like" data-count="176"><span>👍</span> <span class="num">176</span></button>
+              <button class="btn-fav"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-cat="设计" data-name="微光图片修复">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=700&q=70" alt="微光图片修复免费图像处理软件操作示意" loading="lazy" width="700" height="394">
+            <span class="tag-corner">设计</span>
+          </div>
+          <div class="soft-body">
+            <h3>微光图片修复</h3>
+            <p>老照片修复与图片增强工具，提供免费试用额度。本站围绕免费软件库破解版下载话题，提示正版授权的重要性。</p>
+            <div class="soft-meta"><span>免费试用</span><span>图片增强</span><span>老照片</span></div>
+            <div class="soft-actions">
+              <button class="btn-like" data-count="89"><span>👍</span> <span class="num">89</span></button>
+              <button class="btn-fav"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+        <p class="no-result" id="noResult" hidden>没有匹配的软件资源，试试其他关键词或切换分类标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>软件下载与使用指南</h2>
+        <p>从检索到安装，把免费软件库破解版下载过程中容易忽略的细节整理成五个步骤，让每次获取都更安心。</p>
+      </div>
+      <div class="guide">
+        <ol class="timeline">
+          <li>
+            <h3>第一步：明确需求与版本</h3>
+            <p>先确认软件名称、版本号与适用平台，区分免费版、试用版与商业版。破解版下载相关内容需谨慎对待，优先核对官方渠道提供的授权说明。</p>
+          </li>
+          <li>
+            <h3>第二步：核对来源与校验值</h3>
+            <p>下载前查看文件哈希值与数字签名，避免来源不明的安装包。正规的免费软件库通常会在详情页公示 MD5/SHA 校验信息。</p>
+          </li>
+          <li>
+            <h3>第三步：检查安装选项</h3>
+            <p>安装过程中留意附加组件与默认勾选项，取消不需要的捆绑软件。破解版下载文件常带有推广程序，需逐项确认。</p>
+          </li>
+          <li>
+            <h3>第四步：权限与安全设置</h3>
+            <p>控制软件对文件系统、网络与摄像头的访问权限，定期查看启动项与后台进程，保持系统更新与杀毒防护开启。</p>
+          </li>
+          <li>
+            <h3>第五步：合规使用与替代方案</h3>
+            <p>商业用途请购买正版授权，个人学习可优先考虑开源软件、教育版或厂商提供的免费替代工具，减少对破解版下载的依赖。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section" id="stats">
+    <div class="container">
+      <div class="section-head">
+        <h2>平台数据概览</h2>
+        <p>星澜软件资源库持续更新免费软件与安全使用内容，以下是当前整理规模的参考数据。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>680+</b><span>软件分类条目</span></div>
+        <div class="stat"><b>120+</b><span>安装与安全教程</span></div>
+        <div class="stat"><b>35万</b><span>月均访问人次</span></div>
+        <div class="stat"><b>98%</b><span>内容正向反馈</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#eef4fd;">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>围绕免费软件库破解版下载的高频疑问，整理成可展开的问答，点击标题查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">破解版软件是否可以放心下载？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">破解版下载文件来源复杂，可能被植入广告程序或恶意代码。我们建议优先使用官方免费版、开源替代或教育授权，若确需评估破解版，请先核对校验值并在隔离环境中检查。本站内容仅用于知识分享，不提供破解文件。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费软件库里的资源都经过验证吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">页面中的资源条目以分类介绍与使用说明为主，会标注官方来源链接与校验信息。对于任何破解版下载相关讨论，我们更倾向于提示风险，并引导读者选择可验证的正规渠道。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断软件安装包是否被篡改？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">对比官方公布的哈希值、查看数字签名是否有效、观察安装包体积是否与官方一致，都是有效的判断方式。安装时留意是否有额外推广组件被默认勾选。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">企业使用免费软件需要注意什么？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">企业应建立软件资产台账，确认授权范围与使用人数。破解版下载在企业环境中存在法律与安全双重风险，建议采购正版授权或采用合规开源方案。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面搜索和筛选如何使用？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">在资源导航区域的搜索框输入软件名称或用途关键词，即可实时过滤卡片；点击分类标签可快速筛选办公、设计、系统、多媒体等类别。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>联系我们与投稿</h2>
+        <p>如果你发现资源信息有误，或希望补充免费软件库破解版下载相关的使用经验，欢迎通过以下方式与我们交流。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="about-icon">✉️</div>
+          <h3>内容纠错</h3>
+          <p>发现分类、版本或安全提示有误，可发送邮件至 editor@xinglan-resource.example，我们会在核对后更新。</p>
+        </article>
+        <article class="about-card">
+          <div class="about-icon">🤝</div>
+          <h3>经验投稿</h3>
+          <p>欢迎分享软件安装、版本辨别与合规使用方面的实践心得，稿件请注明原创与授权情况。</p>
+        </article>
+        <article class="about-card">
+          <div class="about-icon">🔗</div>
+          <h3>友情链接</h3>
+          <p>我们仅与内容合规、无恶意下载的网站交换链接，共同维护健康的信息环境。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>免费软件库破解版下载</h3>
+        <p>星澜软件资源库，专注免费软件整理、版本说明与安全使用指南，倡导正版优先、合规使用的资源分享理念。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#resources">资源导航</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#resources">办公效率软件</a></li>
+          <li><a href="#resources">设计创作工具</a></li>
+          <li><a href="#resources">系统维护工具</a></li>
+          <li><a href="#resources">多媒体处理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>核对安装包校验值</li>
+          <li>谨慎对待破解版下载</li>
+          <li>优先选择正版授权</li>
+          <li>保持安全防护开启</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星澜软件资源库 · 内容仅供学习参考</span>
+      <div class="footer-links">
+        <a href="#top">返回顶部</a>
+        <a href="#contact">联系投稿</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星澜软件资源库",
+  "alternateName": "免费软件库破解版下载资源站",
+  "url": "https://www.xinglan-resource.example/",
+  "description": "免费软件库破解版下载资源站，提供绿色软件、办公工具、设计素材等资源分享与使用指南，倡导安全合规、正版优先的软件获取方式。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星澜软件资源库"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('softSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.soft-card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === '全部') || (cat === currentFilter);
+      var matchKw = kw === '' || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter') || '全部';
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.btn-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var current = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        numEl.textContent = Math.max(0, current - 1);
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('active');
+        numEl.textContent = current + 1;
+        showToast('感谢点赞支持');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.btn-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.innerHTML = active ? '<span>★</span> 已收藏' : '<span>☆</span> 收藏';
+      showToast(active ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = null;
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

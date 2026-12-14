@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>银杏tv_银杏tv高清影视直播_银杏tv影视内容平台</title>
+<meta name="description" content="银杏tv是专注高清影视与直播内容的综合平台，提供银杏tv热门剧集、影厅专题、创作社区与会员权益，随时畅享流畅观影体验。">
+<meta name="keywords" content="银杏tv,高清影视直播,影视内容平台,银杏tv剧集">
+<meta name="author" content="银杏tv">
+<meta name="theme-color" content="#0f6b53">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "银杏tv",
+  "alternateName": "银杏TV",
+  "url": "https://www.yinxingtv.example",
+  "logo": "https://www.yinxingtv.example/logo.png",
+  "description": "银杏tv是专注高清影视与直播内容的综合平台，提供热门剧集、专题影厅与创作社区服务。",
+  "sameAs": ["https://www.yinxingtv.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#0f6b53;
+  --brand-deep:#0a4a3a;
+  --brand-light:#d9f0e7;
+  --accent:#e2a33c;
+  --accent-soft:#fbefd6;
+  --ink:#16302b;
+  --ink-soft:#4c625c;
+  --line:#d9e5e0;
+  --bg:#f4faf7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,107,83,.10);
+  --shadow-sm:0 4px 14px rgba(15,107,83,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.42vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light)}
+.btn-accent{background:var(--accent);color:#3b2a06}
+.btn-accent:hover,.btn-accent:focus-visible{filter:brightness(1.06);transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand) 0%,#38a37f 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-desktop{display:flex;align-items:center;gap:1.5rem}
+.nav-desktop a{font-size:.95rem;color:var(--ink-soft);position:relative;padding:.25rem 0;transition:.2s}
+.nav-desktop a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--brand);transition:.25s}
+.nav-desktop a:hover,.nav-desktop a:focus-visible{color:var(--brand-deep)}
+.nav-desktop a:hover::after,.nav-desktop a:focus-visible::after{width:100%}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.menu-toggle{
+  display:none;background:var(--brand-light);border:none;color:var(--brand-deep);
+  width:44px;height:44px;border-radius:12px;cursor:pointer;font-size:1.4rem;line-height:1;
+}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:.9rem 4vw;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+.mobile-nav a:hover{background:var(--brand-light);color:var(--brand-deep)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(120% 130% at 85% 0%,rgba(226,163,60,.30) 0%,transparent 55%),
+    linear-gradient(150deg,var(--brand-deep) 0%,#0f6b53 48%,#1c8a6b 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.18;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;padding:5rem 0 4.5rem}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);padding:.35rem .9rem;border-radius:999px;
+  font-size:.82rem;letter-spacing:.5px;margin-bottom:1.2rem;
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.86);max-width:34rem;margin-bottom:1.8rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn-ghost:hover,.hero .btn-ghost:focus-visible{background:rgba(255,255,255,.15)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.3rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.75)}
+.hero-visual{position:relative}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:.85rem;box-shadow:0 24px 50px rgba(0,0,0,.28);
+  backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:13px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;padding:.7rem .3rem .1rem;font-size:.85rem;color:rgba(255,255,255,.9)}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#ff6b6b;display:inline-block;margin-right:.4rem;animation:pulse 1.6s infinite}
+/* section base */
+section{padding:4.2rem 0}
+.sec-head{max-width:640px;margin-bottom:2.4rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-light);padding:.25rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.3;color:var(--brand-deep);margin-bottom:.7rem}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+/* entry cards */
+.entry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;box-shadow:var(--shadow-sm);transition:.28s ease;cursor:pointer;
+}
+.entry:hover,.entry:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.entry .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-size:1.3rem;margin-bottom:1rem;
+}
+.entry h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.4rem}
+.entry p{font-size:.88rem;color:var(--ink-soft)}
+/* content list filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1.1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.search-row input{
+  flex:1 1 220px;padding:.7rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.show-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.show-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);transition:.28s ease;display:flex;flex-direction:column;
+}
+.show-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.show-card .thumb{position:relative;overflow:hidden}
+.show-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.show-card:hover .thumb img{transform:scale(1.06)}
+.badge-type{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,107,83,.88);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.badge-hot{
+  position:absolute;right:.7rem;top:.7rem;background:var(--accent);color:#3b2a06;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.show-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.show-body h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.35rem}
+.show-body .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.55rem}
+.show-body p{font-size:.87rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.act{display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;color:var(--ink-soft);background:none;border:none;cursor:pointer;padding:.3rem .5rem;border-radius:8px;transition:.2s}
+.act:hover{background:var(--brand-light);color:var(--brand-deep)}
+.act.liked{color:#c2410c;font-weight:700}
+.act.saved{color:var(--brand);font-weight:700}
+/* feature / intro */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.about-text h2{font-size:clamp(1.5rem,2.6vw,2rem);color:var(--brand-deep);margin-bottom:1rem}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem;font-size:.96rem}
+.ticks{display:grid;gap:.7rem;margin-top:1.4rem}
+.ticks li{display:flex;gap:.65rem;font-size:.92rem;color:var(--ink)}
+.ticks li::before{content:"✓";color:var(--brand);font-weight:800;flex-shrink:0}
+/* timeline */
+.timeline{position:relative;margin-left:.5rem;padding-left:1.6rem;border-left:2px solid var(--brand-light)}
+.tl-item{position:relative;padding-bottom:1.9rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-2.14rem;top:.35rem;width:13px;height:13px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--brand-light);
+}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.tl-item h3{font-size:1.02rem;color:var(--brand-deep);margin:.25rem 0 .3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+/* data / numbers */
+.stats-band{background:linear-gradient(120deg,var(--brand-deep),#15805f);color:#fff;border-radius:24px;padding:2.8rem 2rem}
+.stats-band .inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+.stats-band strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--accent);line-height:1.2}
+.stats-band span{font-size:.88rem;color:rgba(255,255,255,.82)}
+/* faq */
+.faq-list{max-width:820px;margin-inline:auto;display:grid;gap:.9rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:var(--brand);box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.3rem;background:none;border:none;text-align:left;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--brand-deep);font-family:inherit;
+}
+.faq-q .arrow{transition:.3s;color:var(--brand);font-size:1.1rem;flex-shrink:0}
+.faq-item.open .faq-q .arrow{transform:rotate(90deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;font-size:.9rem;color:var(--ink-soft)}
+/* comment */
+.comment-box{max-width:820px;margin-inline:auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.6rem;box-shadow:var(--shadow-sm)}
+.comment-box h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:1rem}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;min-height:90px;background:var(--bg);color:var(--ink);
+}
+.comment-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.comment-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;flex-wrap:wrap;gap:.8rem}
+.comment-foot .hint{font-size:.8rem;color:var(--ink-soft)}
+.comment-list{margin-top:1.4rem;display:grid;gap:1rem}
+.comment-item{display:flex;gap:.8rem;padding-top:1rem;border-top:1px solid var(--line)}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:700;font-size:.9rem;
+}
+.comment-item .who{font-size:.88rem;font-weight:700;color:var(--brand-deep)}
+.comment-item .txt{font-size:.88rem;color:var(--ink-soft)}
+/* cta */
+.cta-band{
+  background:linear-gradient(130deg,#0a4a3a,#1c8a6b 65%,#2fa07d);color:#fff;
+  border-radius:24px;padding:3rem 2rem;text-align:center;
+}
+.cta-band h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:.8rem}
+.cta-band p{color:rgba(255,255,255,.85);max-width:34rem;margin:0 auto 1.6rem;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;max-width:440px;margin-inline:auto;flex-wrap:wrap;justify-content:center}
+.cta-form input{
+  flex:1 1 200px;padding:.75rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.65)}
+.cta-form input:focus{outline:none;background:rgba(255,255,255,.22);border-color:#fff}
+/* footer */
+.site-footer{background:#0b3a2f;color:rgba(255,255,255,.78);padding:3.2rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.5px}
+.site-footer .f-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.25rem;margin-bottom:.9rem}
+.site-footer p{font-size:.86rem;line-height:1.8;color:rgba(255,255,255,.62)}
+.site-footer li{margin-bottom:.5rem}
+.site-footer li a{font-size:.86rem;color:rgba(255,255,255,.62);transition:.2s}
+.site-footer li a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:rgba(255,255,255,.5)}
+.footer-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.footer-tags span{font-size:.72rem;border:1px solid rgba(255,255,255,.2);padding:.15rem .55rem;border-radius:999px;color:rgba(255,255,255,.55)}
+/* back to top */
+#toTop{
+  position:fixed;right:clamp(14px,3vw,30px);bottom:clamp(14px,3vw,30px);
+  width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:3.6rem 0}
+  .hero-visual{order:-1;max-width:520px}
+  .entry-grid{grid-template-columns:repeat(2,1fr)}
+  .show-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .stats-band .inner{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-desktop,.header-actions .btn-ghost{display:none}
+  .menu-toggle{display:block}
+  .header-actions .btn-primary{padding:.55rem 1rem;font-size:.85rem}
+  section{padding:3rem 0}
+  .entry-grid{grid-template-columns:1fr}
+  .show-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .stats-band .inner{grid-template-columns:1fr 1fr;gap:1.2rem}
+  .stats-band{padding:2rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="银杏tv 首页">
+      <span class="logo-mark">杏</span>银杏tv
+    </a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#library">影视片库</a>
+      <a href="#feature">平台特色</a>
+      <a href="#story">发展历程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入会员</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#join" class="btn btn-ghost">登录</a>
+      <a href="#join" class="btn btn-primary">免费体验</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileNav">☰</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <a href="#home">首页</a>
+    <a href="#library">影视片库</a>
+    <a href="#feature">平台特色</a>
+    <a href="#story">发展历程</a>
+    <a href="#faq">常见问题</a>
+    <a href="#join">加入会员</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge"><i></i>银杏tv · 2026 冬季高清片单上线</span>
+        <h1 id="hero-title">银杏tv <em>高清影视直播</em>新体验</h1>
+        <p class="lead">银杏tv聚合优质剧集、影院专题与内容创作社区，以稳定的播放与细腻画质为观众提供沉浸式观看体验。打开银杏tv，随时进入属于你的光影时刻。</p>
+        <div class="hero-cta">
+          <a href="#library" class="btn btn-primary">浏览热门片库</a>
+          <a href="#feature" class="btn btn-ghost">了解平台特色</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>部精选影视内容</span></div>
+          <div><strong>960万</strong><span>月活跃观看用户</span></div>
+          <div><strong>4K</strong><span>主力清晰度支持</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="银杏tv高清影视放映场景与观众观看画面" width="900" height="563" loading="eager">
+          <div class="cap"><span><span class="live-dot"></span>银杏tv 正在热播</span><span>更新至第 24 集</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTRIES -->
+  <section aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">快捷入口</span>
+        <h2 id="entry-title">从四个方向进入银杏tv</h2>
+        <p>无论是追剧、看直播、参与创作还是管理收藏，银杏tv都提供清晰直接的入口，让每一次打开都更快抵达想看的内容。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="entry" tabindex="0">
+          <div class="ico">▶</div>
+          <h3>热播剧集</h3>
+          <p>银杏tv每日更新剧集排播，覆盖都市、悬疑、生活纪实等题材，自动续播与多端进度同步。</p>
+        </article>
+        <article class="entry" tabindex="0">
+          <div class="ico">◉</div>
+          <h3>影视直播</h3>
+          <p>专题影厅与活动直播同步开放，画质自适应，弱网环境下依然保持顺畅观感。</p>
+        </article>
+        <article class="entry" tabindex="0">
+          <div class="ico">✎</div>
+          <h3>创作社区</h3>
+          <p>影评、片段与观后感在银杏tv汇聚，创作者可获得章节标注与内容推荐支持。</p>
+        </article>
+        <article class="entry" tabindex="0">
+          <div class="ico">☆</div>
+          <h3>我的收藏</h3>
+          <p>收藏清单集中管理，跨设备同步，想看的内容不会因换设备而丢失记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" style="background:#fff;border-block:1px solid var(--line)" aria-labelledby="lib-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">银杏tv 片库</span>
+        <h2 id="lib-title">按兴趣筛选，找到你想看的内容</h2>
+        <p>银杏tv片库按题材与热度整理，支持关键词快速检索与标签筛选，帮助观众在几分钟内锁定下一部想看的内容。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="showSearch" placeholder="搜索银杏tv剧集、专题或直播关键词…" aria-label="搜索银杏tv内容">
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧集">剧集</button>
+        <button class="chip" data-filter="直播">直播</button>
+        <button class="chip" data-filter="专题">专题</button>
+        <button class="chip" data-filter="社区">社区</button>
+      </div>
+
+      <div class="show-grid" id="showGrid">
+
+        <article class="show-card" data-type="剧集" data-name="长街灯火 都市剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="银杏tv都市剧集长街灯火的夜景剧照" width="800" height="500" loading="lazy">
+            <span class="badge-type">剧集</span><span class="badge-hot">热播</span>
+          </div>
+          <div class="show-body">
+            <h3>长街灯火</h3>
+            <div class="meta">都市情感 · 全 32 集 · 4K</div>
+            <p>以城市夜班工作者的日常为线索，讲述普通人在灯火之间彼此照应的故事，银杏tv全网首播并保持稳定更新。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞 长街灯火">👍 <span>128</span></button>
+              <button class="act save" aria-label="收藏 长街灯火">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="剧集" data-name="雾海回声 悬疑剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="银杏tv悬疑剧集雾海回声的片场氛围照" width="800" height="500" loading="lazy">
+            <span class="badge-type">剧集</span>
+          </div>
+          <div class="show-body">
+            <h3>雾海回声</h3>
+            <div class="meta">悬疑推理 · 全 18 集 · 完结</div>
+            <p>改编自同名长篇小说，通过沿海小镇的旧案回溯，呈现两条时间线交错的叙事结构，适合一口气追完。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞 雾海回声">👍 <span>96</span></button>
+              <button class="act save" aria-label="收藏 雾海回声">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="直播" data-name="银杏夜场电影直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="银杏tv银杏夜场电影直播的大银幕画面" width="800" height="500" loading="lazy">
+            <span class="badge-type">直播</span><span class="badge-hot">进行中</span>
+          </div>
+          <div class="show-body">
+            <h3>银杏夜场电影直播</h3>
+            <div class="meta">每晚 20:30 · 影厅直播</div>
+            <p>银杏tv夜场影厅每日精选一部影片同步放映，开播前十分钟开放入场，支持弹幕与实时画质切换。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞 银杏夜场电影直播">👍 <span>214</span></button>
+              <button class="act save" aria-label="收藏 银杏夜场电影直播">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="专题" data-name="山海纪录片专题">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="银杏tv山海纪录片专题的自然取景画面" width="800" height="500" loading="lazy">
+            <span class="badge-type">专题</span>
+          </div>
+          <div class="show-body">
+            <h3>山海纪录片专题</h3>
+            <div class="meta">纪实影像 · 12 部合辑</div>
+            <p>从高原到海岛，银杏tv整理年度优秀纪实影像，配合导览解说与创作者手记，呈现更立体的观看角度。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞 山海纪录片专题">👍 <span>73</span></button>
+              <button class="act save" aria-label="收藏 山海纪录片专题">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="社区" data-name="影评创作社区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="银杏tv影评创作社区的创作讨论场景" width="800" height="500" loading="lazy">
+            <span class="badge-type">社区</span>
+          </div>
+          <div class="show-body">
+            <h3>影评创作社区</h3>
+            <div class="meta">创作者专栏 · 每周精选</div>
+            <p>在银杏tv社区发布长评与短评，可关联具体剧集时间点，读者点击即可跳转对应片段查看。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞 影评创作社区">👍 <span>58</span></button>
+              <button class="act save" aria-label="收藏 影评创作社区">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="直播" data-name="新剧首映发布会直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="银杏tv新剧首映发布会直播的现场舞台" width="800" height="500" loading="lazy">
+            <span class="badge-type">直播</span>
+          </div>
+          <div class="show-body">
+            <h3>新剧首映发布会直播</h3>
+            <div class="meta">活动直播 · 周五 19:00</div>
+            <p>银杏tv对新剧首映活动进行全程直播，主创访谈与幕后花絮同步放送，直播结束后回看保留七天。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞 新剧首映发布会直播">👍 <span>141</span></button>
+              <button class="act save" aria-label="收藏 新剧首映发布会直播">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" style="display:none;text-align:center;color:var(--ink-soft);margin-top:2rem;font-size:.92rem;">没有找到匹配的银杏tv内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature" aria-labelledby="feat-title">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1000&q=70" alt="银杏tv播放界面与多终端观看体验展示" width="1000" height="750" loading="lazy">
+      </div>
+      <div class="about-text">
+        <span class="sec-tag">平台特色</span>
+        <h2 id="feat-title">银杏tv，让观看更从容</h2>
+        <p>银杏tv围绕“看得清、找得快、留得住”三个目标打磨产品：画质随网络自适应、内容按兴趣归类、观看记录跨端同步，减少在找片与等待上的时间消耗。</p>
+        <p>在内容呈现上，银杏tv注重片单编排的节奏感，专题、剧集与直播按时间与主题组合，让不同观看习惯的用户都能快速进入状态。</p>
+        <ul class="ticks">
+          <li>高清画质自适应，弱网自动降码保持连贯</li>
+          <li>片库标签化整理，支持题材与热度双层筛选</li>
+          <li>多端进度同步，手机、平板与电视无缝续看</li>
+          <li>创作者专栏与时间点关联，影评直达对应片段</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section aria-label="银杏tv平台数据">
+    <div class="wrap">
+      <div class="stats-band">
+        <div class="inner">
+          <div><strong>12,800+</strong><span>精选影视内容</span></div>
+          <div><strong>960万</strong><span>月活跃观看用户</span></div>
+          <div><strong>320+</strong><span>合作创作者专栏</span></div>
+          <div><strong>99.95%</strong><span>播放服务可用率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">发展历程</span>
+        <h2 id="story-title">银杏tv一路走来的关键节点</h2>
+        <p>从内容聚合到自主研发播放链路，银杏tv持续围绕观看体验迭代产品能力，并逐步建立创作者生态。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2021 · 起步</time>
+          <h3>银杏tv影视频道上线</h3>
+          <p>首批上线剧集与专题栏目，建立内容审核与标签体系，完成基础播放能力搭建。</p>
+        </div>
+        <div class="tl-item">
+          <time>2023 · 成长</time>
+          <h3>直播影厅与多端同步开放</h3>
+          <p>银杏tv引入夜场直播与活动直播，同步完善移动端与电视端体验，观看记录实现跨设备同步。</p>
+        </div>
+        <div class="tl-item">
+          <time>2025 · 深化</time>
+          <h3>创作者社区正式发布</h3>
+          <p>影评、片段与观后感内容形成社区闭环，创作者可关联剧集时间点，读者一键跳转对应片段。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 · 当下</time>
+          <h3>4K 清晰度与智能编排升级</h3>
+          <p>银杏tv主力清晰度提升至 4K，片单编排引入兴趣模型，帮助用户更快发现符合口味的内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="sec-tag">常见问题</span>
+        <h2 id="faq-title">关于银杏tv你可能想知道的</h2>
+        <p>这里整理了用户使用银杏tv时最常提出的问题，点击即可展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">银杏tv支持哪些设备观看？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>银杏tv支持手机、平板、电脑与智能电视浏览器访问，登录同一账号后观看进度会自动同步，换设备也能接着看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">银杏tv的画质如何自适应？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>播放器会实时检测网络状况，在 4K、1080P 与 720P 之间平滑切换，弱网环境下优先保证播放连贯，恢复后自动提升清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播内容错过还能回看吗？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>银杏tv的影厅直播与活动直播在结束后保留回看入口，一般保留七天，具体以片单页面标注的回看时限为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在银杏tv发布影评？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>登录后进入创作者社区，选择对应剧集即可撰写长评或短评，支持标注具体时间点，发布后会出现在该作品的影评列表中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容会过期吗？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>收藏清单长期有效，若某部作品因版权调整下架，银杏tv会在收藏页给出提示，并在恢复上线后同步回到清单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT -->
+  <section aria-labelledby="cmt-title">
+    <div class="wrap">
+      <div class="comment-box">
+        <h3 id="cmt-title">说说你在银杏tv的观看体验</h3>
+        <textarea id="commentInput" placeholder="分享你最近在银杏tv追的剧集或看过的一场直播…" aria-label="发表评论"></textarea>
+        <div class="comment-foot">
+          <span class="hint">友善交流，内容将在审核后展示</span>
+          <button class="btn btn-primary" id="commentBtn">发布评论</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment-item">
+            <div class="avatar">林</div>
+            <div>
+              <div class="who">林间信使</div>
+              <div class="txt">银杏tv的夜场直播很有氛围，画质切换几乎感觉不到停顿。</div>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar">周</div>
+            <div>
+              <div class="who">周末观影团</div>
+              <div class="txt">片库标签做得细，找纪录片专题特别快，已经收藏了三部。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="join-title">现在加入银杏tv</h2>
+        <p>留下邮箱即可获取银杏tv最新片单与直播预告，第一时间了解热门剧集更新节奏与专题影厅排期。</p>
+        <div class="cta-form">
+          <input type="email" id="joinEmail" placeholder="请输入你的邮箱地址" aria-label="订阅银杏tv片单邮件">
+          <button class="btn btn-accent" id="joinBtn">订阅片单</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-logo"><span class="logo-mark" style="width:34px;height:34px;font-size:.9rem">杏</span>银杏tv</div>
+        <p>银杏tv是专注高清影视与直播内容的综合平台，围绕剧集、专题影厅与创作社区，为观众提供稳定、清晰、顺畅的观看体验。</p>
+        <div class="footer-tags">
+          <span>银杏tv高清影视</span><span>银杏tv直播影厅</span><span>银杏tv片库</span>
+        </div>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#library">热门剧集</a></li>
+          <li><a href="#library">直播影厅</a></li>
+          <li><a href="#library">纪录片专题</a></li>
+          <li><a href="#library">创作者社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>平台信息</h4>
+        <ul>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#story">发展历程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">会员订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#join">商务合作</a></li>
+          <li><a href="#join">内容投稿</a></li>
+          <li><a href="#join">意见反馈</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 银杏tv · 保留所有权利</span>
+      <span>本页面内容用于展示银杏tv平台信息与服务介绍</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  toggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      toggle.textContent = '☰';
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.show-card');
+  var searchInput = document.getElementById('showSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.dataset.type;
+      var name = (card.dataset.name || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okType = (currentFilter === 'all' || type === currentFilter);
+      var okKw = (!kw) || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(okType && okKw){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        span.textContent = n + 1;
+        showToast('已点赞，感谢你的喜欢');
+      } else {
+        span.textContent = Math.max(0, n - 1);
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入银杏tv收藏清单' : '已从收藏中移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  commentBtn.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){
+      showToast('请先输入评论内容');
+      commentInput.focus();
+      return;
+    }
+    var item = document.createElement('div');
+    item.className = 'comment-item';
+    var name = '访客' + Math.floor(Math.random()*900 + 100);
+    var av = document.createElement('div');
+    av.className = 'avatar';
+    av.textContent = name.charAt(0);
+    var box = document.createElement('div');
+    var who = document.createElement('div');
+    who.className = 'who';
+    who.textContent = name + ' · 刚刚';
+    var txt = document.createElement('div');
+    txt.className = 'txt';
+    txt.textContent = val;
+    box.appendChild(who);
+    box.appendChild(txt);
+    item.appendChild(av);
+    item.appendChild(box);
+    commentList.insertBefore(item, commentList.firstChild);
+    commentInput.value = '';
+    showToast('评论已发布');
+  });
+
+  /* 订阅 */
+  var joinBtn = document.getElementById('joinBtn');
+  var joinEmail = document.getElementById('joinEmail');
+  joinBtn.addEventListener('click', function(){
+    var v = joinEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      showToast('请输入有效的邮箱地址');
+      joinEmail.focus();
+      return;
+    }
+    joinEmail.value = '';
+    showToast('订阅成功，片单将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
